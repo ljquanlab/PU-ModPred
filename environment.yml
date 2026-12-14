@@ -1,0 +1,16 @@
+name: PU-ModPred
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu130
+      - torch==2.11.0+cu130
+      - setuptools==78.1.0
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - pyarrow==23.0.1
+      - scipy==1.15.3
+      - scikit-learn==1.7.2
+      - tqdm==4.67.1
